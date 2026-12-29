@@ -10,6 +10,20 @@ A full-stack anomaly detection platform I built to ingest sensor readings, store
 
 The goal was to keep the system practical: easy to run locally, simple to deploy, and complete enough to show the full data flow from ingestion to prediction.
 
+![Data monitoring dashboard with alerts](docs/images/cover.jpg)
+
+## Screenshots
+
+**Dashboard:** totals, recent readings and unusual values marked in red.
+
+![Dashboard with totals and a chart of recent readings](docs/images/dashboard.jpg)
+
+| Results table | CSV upload |
+| --- | --- |
+| ![Table of scored readings marked normal or anomaly](docs/images/results-table.jpg) | ![CSV upload page](docs/images/csv-upload.jpg) |
+
+These screenshots use generated sample readings.
+
 ## Demo Flow
 
 1. Send readings from the API, CSV uploader, or browser simulator.
