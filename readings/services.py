@@ -86,7 +86,7 @@ def detect_anomaly(reading):
 
 
 def _z_score_detection(value, values):
-    if len(values) < 3:
+    if len(values) < 5:
         return DetectionResult(
             0.0,
             False,
