@@ -11,7 +11,12 @@ jobs:
     steps:
       - name: Call processing endpoint
         run: |
-          curl -X POST "$APP_URL/api/process-pending/" \
+          if [ -z "$APP_URL" ]; then
+            echo "APP_URL is not set, so there is no hosted app to call."
+            exit 0
+          fi
+          curl --fail --silent --show-error --retry 3 --max-time 90 \
+            -X POST "$APP_URL/api/process-pending/" \
             -H "X-Process-Token: $PROCESS_TOKEN"
         env:
           APP_URL: ${{ secrets.APP_URL }}
